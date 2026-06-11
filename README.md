@@ -1,0 +1,1 @@
+[![CI with GitHub Actions using Maven and JUnit | © 2026 by annguyenphuc](https://github.com/annguyenphuc/math-util-junit5/actions/workflows/ci-maven.yml/badge.svg)](https://github.com/annguyenphuc/math-util-junit5/actions/workflows/ci-maven.yml)
